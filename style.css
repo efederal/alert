@@ -1,0 +1,133 @@
+:root{
+  --bg:#121212;
+  --panel:#1e1e1e;
+  --muted:#bdbdbd;
+  --text:#e0e0e0;
+  --accent:#90caf9;
+  --border:#2a2a2a;
+}
+
+*{box-sizing:border-box}
+
+html,body{
+  height:100%;
+  margin:0;
+}
+
+body{
+  font-family:'Roboto Condensed',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+.site-header{
+  padding:1rem;
+  background:var(--panel);
+  display:grid;
+  gap:.75rem;
+  justify-items:center;
+  border-bottom:1px solid var(--border);
+}
+
+.site-header h1{
+  margin:0;
+  font-weight:700;
+  letter-spacing:.5px;
+}
+
+#search{
+  width:100%;
+  max-width:520px;
+  padding:.65rem .8rem;
+  border:1px solid var(--border);
+  background:#161616;
+  color:var(--text);
+  border-radius:6px;
+  outline:none;
+}
+
+#search:focus{
+  border-color:var(--accent);
+  box-shadow:0 0 0 3px rgba(144,202,249,.15);
+}
+
+#people-container{
+  padding:1rem;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:1rem;
+  align-items:stretch;
+}
+
+.person-card{
+  display:grid;
+  grid-template-columns:100px 1fr;
+  gap:1rem;
+  padding:1rem;
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:10px;
+  box-shadow:0 2px 6px rgba(0,0,0,.25);
+}
+
+.person-media{
+  width:100%;
+  aspect-ratio:1/1;
+  border-radius:8px;
+  overflow:hidden;
+  background:#0f0f0f;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.person-image{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+.person-content h2{
+  margin:.2rem 0 .4rem 0;
+  font-size:1.2rem;
+}
+
+.person-date{
+  font-size:0.85rem;
+  color:var(--muted);
+  margin:0 0 .5rem 0;
+}
+
+.person-desc{
+  margin:.2rem 0 .6rem 0;
+  color:var(--muted);
+}
+
+.person-tags{
+  margin:.2rem 0 .6rem 0;
+}
+
+.person-links{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.4rem;
+}
+
+.person-links a{
+  color:var(--accent);
+  text-decoration:none;
+  border:1px solid var(--border);
+  padding:.25rem .5rem;
+  border-radius:6px;
+}
+
+@media (max-width:560px){
+  .person-card{
+    grid-template-columns:1fr;
+  }
+  .person-media{
+    max-width:320px;
+    margin:0 auto;
+  }
+}

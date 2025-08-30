@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EFED ALERT</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>EFED ALERT</h1>
+    <input type="text" id="search" placeholder="Search by name or tag..." aria-label="Search" />
+  </header>
+
+  <main id="people-container" aria-live="polite"></main>
+
+  <template id="person-card-template">
+    <article class="person-card">
+      <div class="person-media">
+        <img class="person-image" alt="" loading="lazy">
+      </div>
+      <div class="person-content">
+        <h2 class="person-name"></h2>
+        <p class="person-date"></p>
+        <p class="person-desc"></p>
+        <p class="person-tags"><strong>Tags:</strong> <span class="tags-list"></span></p>
+        <div class="person-links"></div>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
